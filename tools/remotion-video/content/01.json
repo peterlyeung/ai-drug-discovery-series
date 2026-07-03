@@ -1,0 +1,51 @@
+{
+  "id": "01-ai-augmented-pipeline",
+  "title": "The AI-Augmented Pipeline",
+  "slides": [
+    {
+      "type": "title",
+      "title": "The AI-Augmented Pipeline",
+      "subtitle": "A map of where AI plugs in, stage by stage",
+      "eyebrow": "Episode 01 \u2014 ai-drug-discovery-series",
+      "narration": "Discovery, preclinical, phase one, phase two, phase three, approval. Each arrow is where most candidates die, and each stage has historically taken months to years of manual, wet-lab-heavy work. AI's pitch is not to replace this pipeline, it's to compress and de-risk each stage of it. This episode is the map \u2014 where AI actually plugs in, and why each stage matters.",
+      "audioFile": "audio/01-ai-augmented-pipeline/slide-01.wav",
+      "durationInFrames": 704
+    },
+    {
+      "type": "steps",
+      "heading": "Stage by stage: discovery to design",
+      "items": [
+        "Target identification \u2014 ML mines omics data, health records, and literature to find druggable targets faster than manual curation.",
+        "Protein structure prediction \u2014 predicts 3D structure from sequence alone, replacing months of crystallography with minutes of computation.",
+        "Virtual screening \u2014 AI scores millions of compounds for binding likelihood before any wet-lab testing.",
+        "De novo molecule design \u2014 generative models design entirely novel molecules from scratch, rather than screening an existing library."
+      ],
+      "narration": "The first four stages. Target identification: machine learning mines omics data, health records, and scientific literature to find disease-gene and protein links faster than manual curation \u2014 get the target wrong and everything downstream is wasted. Protein structure prediction: predicts 3D structure from sequence alone, replacing months of crystallography with minutes of computation \u2014 you can't design a molecule to bind a target you can't see the shape of. Virtual screening: AI scores millions to billions of compounds for binding likelihood computationally, cutting hit-finding from months to days. And de novo molecule design: rather than screening an existing library, generative models design entirely novel molecules from scratch with desired properties \u2014 this is where AI-designed drugs actually come from.",
+      "audioFile": "audio/01-ai-augmented-pipeline/slide-02.wav",
+      "durationInFrames": 1596
+    },
+    {
+      "type": "steps",
+      "heading": "Stage by stage: safety to trials",
+      "items": [
+        "ADMET prediction \u2014 predicts absorption, metabolism, and toxicity early, before expensive clinical testing.",
+        "Biomarker discovery \u2014 identifies patient-stratification signals for precision-medicine trial design.",
+        "Clinical trial optimization \u2014 AI mines health records for patient matching and simulates trials to optimize design."
+      ],
+      "narration": "The remaining three. ADMET prediction: predicts absorption, distribution, metabolism, excretion, and toxicity early \u2014 a molecule that binds perfectly but gets destroyed by the liver in minutes is useless, and catching that before an expensive clinical trial is the whole point. Biomarker discovery: identifies patient-stratification signals from imaging, genomics, and phenotypic data, enabling precision-medicine trial design \u2014 finding who's actually likely to respond, instead of trialing everyone. And clinical trial optimization: AI mines health records for patient matching and simulates trials in silico to optimize eligibility, dosing, and design \u2014 we'll go deep on this one in episode three.",
+      "audioFile": "audio/01-ai-augmented-pipeline/slide-03.wav",
+      "durationInFrames": 1365
+    },
+    {
+      "type": "text",
+      "heading": "The throughline",
+      "paragraphs": [
+        "Every one of these stages is fundamentally the same move: replace a slow, expensive, physical experiment with a fast, cheap, computational prediction \u2014 and only spend the slow expensive resource on the candidates the model is most confident about.",
+        "The value isn't that AI is smarter than a chemist. It's throughput and triage."
+      ],
+      "narration": "Here's the throughline across every one of these stages. It's the same move, over and over: replace a slow, expensive, physical experiment with a fast, cheap, computational prediction, and only spend the slow expensive resource, the wet lab, the human trial, on the candidates the model is most confident about. The value here isn't that AI is smarter than a chemist. It's throughput and triage. Next episode, we go deep on the two stages that have produced almost all of the field's actual scientific breakthroughs: protein structure and molecule design.",
+      "audioFile": "audio/01-ai-augmented-pipeline/slide-04.wav",
+      "durationInFrames": 1034
+    }
+  ]
+}

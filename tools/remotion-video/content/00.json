@@ -1,0 +1,97 @@
+{
+  "id": "00-series-overview",
+  "title": "AI in Drug Discovery",
+  "slides": [
+    {
+      "type": "title",
+      "title": "AI in Drug Discovery",
+      "subtitle": "Why now, and what this course covers",
+      "eyebrow": "Episode 00 \u2014 series overview",
+      "narration": "Traditional drug discovery takes ten to fifteen years and commonly costs over a billion dollars per approved drug, with most candidates that enter the pipeline never making it to approval. AI is now being applied across nearly every stage of that pipeline, with one explicit goal: fail faster and cheaper on bad candidates instead of finding out they don't work in an expensive late-stage trial. This series is about what that actually looks like today, not the hype version.",
+      "audioFile": "audio/00-series-overview/slide-01.wav",
+      "durationInFrames": 836
+    },
+    {
+      "type": "text",
+      "heading": "The problem this series explains",
+      "paragraphs": [
+        "Ten to fifteen years from target to approved drug. Commonly cited cost of one to two billion dollars plus per approved drug. High attrition, concentrated in the expensive late clinical stages.",
+        "AI's pitch across this series is not \"replace this pipeline.\" It's \"compress and de-risk each stage of it.\""
+      ],
+      "narration": "Here's the baseline every episode in this series is measured against. Ten to fifteen years from target to approved drug. One to two billion dollars or more per approved drug. And high attrition, meaning most candidates fail, with the most expensive failures happening late, in human trials. AI's pitch is not to replace this pipeline. It's to compress it and de-risk each stage, so failures happen earlier and cheaper.",
+      "audioFile": "audio/00-series-overview/slide-02.wav",
+      "durationInFrames": 750
+    },
+    {
+      "type": "bullets",
+      "heading": "What's genuinely new as of 2026",
+      "items": [
+        "AlphaFold 3 is now the standard baseline for protein structure prediction \u2014 and Isomorphic Labs' IsoDDE more than doubles its accuracy on realistic generalization tests.",
+        "Insilico Medicine's rentosertib posted positive Phase IIa results \u2014 the first clinical proof-of-concept for a drug where both the target and the molecule were AI-discovered.",
+        "Money has followed: Isomorphic Labs raised $2.1B, Insilico IPO'd on the Hong Kong Stock Exchange, Xaira launched with $1B.",
+        "Regulators are moving too \u2014 the FDA and EMA jointly published AI guiding principles in January 2026, the first coordinated US/EU stance."
+      ],
+      "narration": "So what's actually new, not just hyped, as of 2026? AlphaFold 3 is now the standard baseline for protein structure prediction, and Isomorphic Labs' IsoDDE more than doubles its accuracy on realistic generalization tests. Insilico Medicine's rentosertib posted positive Phase 2A results, the first clinical proof of concept for a drug where both the target and the molecule were AI discovered. The money has followed: Isomorphic Labs raised two point one billion dollars, Insilico I P O'd on the Hong Kong Stock Exchange, Xaira launched with a billion dollars. And regulators are moving too, the F D A and E M A jointly published AI guiding principles in January 2026, the first coordinated U.S. slash E U stance on this.",
+      "audioFile": "audio/00-series-overview/slide-03.wav",
+      "durationInFrames": 1509
+    },
+    {
+      "type": "glossary",
+      "heading": "Glossary \u2014 terms used throughout the series",
+      "terms": [
+        {
+          "term": "Target ID",
+          "def": "Finding the specific gene, protein, or pathway a drug should act on."
+        },
+        {
+          "term": "Virtual screening",
+          "def": "Computationally scoring compound libraries for likely binding, before any wet-lab testing."
+        },
+        {
+          "term": "De novo design",
+          "def": "Generating novel molecules from scratch, not screening an existing library."
+        },
+        {
+          "term": "ADMET",
+          "def": "Absorption, Distribution, Metabolism, Excretion, Toxicity \u2014 a molecule's safety/pharmacokinetic profile."
+        },
+        {
+          "term": "Biomarker",
+          "def": "A measurable indicator used to select or stratify patients likely to respond to treatment."
+        }
+      ],
+      "narration": "A handful of terms will come up again and again, so let's define them once. Target identification is finding the specific gene, protein, or pathway a drug should act on. Virtual screening is computationally scoring compound libraries for likely binding before any wet lab testing. De novo design means generating novel molecules from scratch, not screening an existing library. A D M E T covers absorption, distribution, metabolism, excretion, and toxicity, a molecule's safety and pharmacokinetic profile. And a biomarker is a measurable indicator used to select or stratify patients likely to respond to a treatment.",
+      "audioFile": "audio/00-series-overview/slide-04.wav",
+      "durationInFrames": 1202
+    },
+    {
+      "type": "roadmap",
+      "heading": "Where this series is going",
+      "items": [
+        {
+          "num": "01",
+          "text": "The AI-augmented pipeline \u2014 a map of where AI plugs in"
+        },
+        {
+          "num": "02",
+          "text": "Protein structure & molecule design \u2014 the technical core"
+        },
+        {
+          "num": "03",
+          "text": "Clinical trials & regulation \u2014 trial AI and the new FDA/EMA guidance"
+        },
+        {
+          "num": "04",
+          "text": "Who's building this \u2014 the company landscape"
+        },
+        {
+          "num": "05",
+          "text": "Limits & what to watch \u2014 the honest counterweight"
+        }
+      ],
+      "narration": "Here's the plan. Episode one maps the whole pipeline and shows where AI plugs in at each stage. Episode two goes deep on the technical core, protein structure prediction and molecule design. Episode three covers clinical trials and the new regulatory landscape. Episode four is the company map, who's building this and who actually has clinical data to show for it. And episode five is the honest counterweight, the real limits and what to watch for the rest of 2026. Let's get into it.",
+      "audioFile": "audio/00-series-overview/slide-05.wav",
+      "durationInFrames": 932
+    }
+  ]
+}

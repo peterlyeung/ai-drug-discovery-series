@@ -1,0 +1,57 @@
+{
+  "id": "05-limits-what-to-watch",
+  "title": "Limits & What to Watch",
+  "slides": [
+    {
+      "type": "title",
+      "title": "Limits & What to Watch",
+      "subtitle": "The honest counterweight",
+      "eyebrow": "Episode 05 \u2014 ai-drug-discovery-series",
+      "narration": "Every prior episode has been here's what AI does and who's doing it. This one is the honest counterweight \u2014 a course that only hypes the field isn't useful to an audience that will immediately spot the gaps. This episode is what makes the last episode's optimism credible instead of naive.",
+      "audioFile": "audio/05-limits-what-to-watch/slide-01.wav",
+      "durationInFrames": 565
+    },
+    {
+      "type": "grid",
+      "heading": "The real limitations",
+      "cards": [
+        {
+          "title": "Wet-lab bottleneck",
+          "body": "AI can generate thousands of candidates; labs can only validate tens. Real risk of discarding good leads."
+        },
+        {
+          "title": "Generalization gap",
+          "body": "Models struggle outside training distribution \u2014 novel chemical space, disordered protein regions."
+        },
+        {
+          "title": "Unproven at scale",
+          "body": "Most success is preclinical or Phase I/IIa. Phase III readouts are still pending."
+        },
+        {
+          "title": "Reproducibility",
+          "body": "Much evidence is company-reported, with limited independent, standardized benchmarking."
+        },
+        {
+          "title": "AI \u2260 insight",
+          "body": "Autonomous labs accelerate iteration but haven't independently discovered a validated drug end to end."
+        }
+      ],
+      "narration": "Five real limitations. The wet-lab bottleneck: AI can generate thousands of candidate molecules, but a lab can only physically synthesize and test tens of them \u2014 that mismatch creates real triage risk, discarding genuinely good candidates simply because computation outpaces validation. The generalization gap: models perform impressively on benchmarks resembling their training data, but struggle on genuinely novel chemical space or unusual biology like disordered protein regions. Clinical translation is still mostly unproven at scale: most success stories are preclinical or early trial data, and Phase three, the stage that actually proves a treatment works in a large, diverse population, is still pending for this generation of candidates. Reproducibility: much of the evidence is company-reported, with limited independent, standardized benchmarking across platforms. And AI doesn't yet independently discover: autonomous labs and reinforcement-learning-driven experimentation speed up iteration, but haven't discovered a validated drug end to end without human-directed biology guiding target selection and interpretation.",
+      "audioFile": "audio/05-limits-what-to-watch/slide-02.wav",
+      "durationInFrames": 2174
+    },
+    {
+      "type": "bullets",
+      "heading": "What to actually watch for the rest of 2026",
+      "items": [
+        "Insilico's and others' progression toward Phase III data \u2014 the real test.",
+        "Whether the FDA/EMA joint principles translate into concrete approval-pathway changes once finalized in Q2.",
+        "Whether independent, cross-platform benchmarking efforts emerge.",
+        "Isomorphic Labs' promised first clinical trial, targeted for end of 2026."
+      ],
+      "narration": "So what should you actually watch for the rest of 2026? Insilico's and others' progression toward Phase three data, that's the real test. Whether the FDA-EMA joint principles translate into concrete approval-pathway changes once finalized in the second quarter. Whether independent, cross-platform benchmarking efforts emerge to make company claims comparable. And Isomorphic Labs' promised first clinical trial, targeted for the end of 2026. Has AI actually beaten the traditional pipeline's brutal numbers yet, at the only stage that counts? Not yet \u2014 but here's exactly what to watch to find out. That's the series.",
+      "audioFile": "audio/05-limits-what-to-watch/slide-03.wav",
+      "durationInFrames": 1207
+    }
+  ]
+}

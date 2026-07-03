@@ -4,3 +4,6 @@ __pycache__/
 node_modules/
 .env
 .venv/
+tools/render/models/
+tools/remotion-video/out/
+tools/remotion-video/public/audio/

@@ -1,0 +1,63 @@
+{
+  "id": "03-clinical-trials-regulation",
+  "title": "Clinical Trials & Regulation",
+  "slides": [
+    {
+      "type": "title",
+      "title": "Clinical Trials & Regulation",
+      "subtitle": "Where AI-discovered drugs actually get proven, or don't",
+      "eyebrow": "Episode 03 \u2014 ai-drug-discovery-series",
+      "narration": "Everything in the last two episodes produces candidates. Whether any of it mattered gets decided in human trials, and trials themselves are also a place AI is being applied, both to run them better and, increasingly, to decide whether AI's role upstream can even be trusted.",
+      "audioFile": "audio/03-clinical-trials-regulation/slide-01.wav",
+      "durationInFrames": 552
+    },
+    {
+      "type": "bullets",
+      "heading": "AI in trial design and execution",
+      "items": [
+        "Patient matching \u2014 NLP mining of health records to find eligible patients faster. About 80% of trials face enrollment delays.",
+        "In silico trial simulation \u2014 modeling likely outcomes computationally to optimize eligibility, dosing, and adaptive design.",
+        "Biomarker-driven stratification \u2014 enrolling people more likely to respond, improving the odds a real effect is detectable."
+      ],
+      "narration": "Patient matching and recruitment: N L P mining of electronic health records to find eligible patients faster. This addresses a real, unglamorous bottleneck \u2014 roughly eighty percent of trials face enrollment delays, and about a third of Phase three trials fail specifically on enrollment, not efficacy or safety, meaning the drug might have worked but the trial simply couldn't recruit fast enough to find out. In silico trial simulation models likely outcomes computationally to optimize eligibility criteria, dosing, and adaptive design before spending money on the real thing. And biomarker-driven stratification, using patient-selection signals to enroll people more likely to respond, improves the odds a real effect is actually detectable.",
+      "audioFile": "audio/03-clinical-trials-regulation/slide-02.wav",
+      "durationInFrames": 1452
+    },
+    {
+      "type": "roadmap",
+      "heading": "Regulation moved fast in 2025-2026",
+      "items": [
+        {
+          "num": "Jan 25",
+          "text": "FDA draft guidance \u2014 first guidance on AI in regulatory decisions across the product lifecycle"
+        },
+        {
+          "num": "Jan 26",
+          "text": "FDA-EMA joint guiding principles \u2014 first coordinated US/EU stance on AI in drug development"
+        },
+        {
+          "num": "Q2 26",
+          "text": "Final FDA guidance expected, incorporating public comment"
+        },
+        {
+          "num": "Apr 26",
+          "text": "FDA pilot program RFI \u2014 AI-enabled optimization of early-phase trials"
+        }
+      ],
+      "narration": "Regulation moved fast here. January 2025: the FDA's first draft guidance specifically addressing AI used to support regulatory decisions on safety, efficacy, and quality. January 2026: the FDA and EMA jointly published guiding principles, ten high-level good AI practice principles spanning the full product lifecycle \u2014 the first coordinated U.S. and E.U. stance on this, previously each region worked independently. Q2 2026: final FDA guidance is expected, incorporating public comment. And April 2026: an FDA pilot program request for information on AI-enabled optimization of early-phase clinical trials, specifically dose selection, safety monitoring, and trial efficiency.",
+      "audioFile": "audio/03-clinical-trials-regulation/slide-03.wav",
+      "durationInFrames": 1531
+    },
+    {
+      "type": "text",
+      "heading": "The framing worth landing here",
+      "paragraphs": [
+        "Regulators aren't racing to block AI-discovered drugs \u2014 they're racing to build a process for evaluating them, because the traditional approval framework was built around human-designed candidates and human-run trial design.",
+        "The FDA/EMA joint principles are effectively the rulebook for how \"my target was AI-picked and my molecule was AI-designed\" claims get evaluated going forward."
+      ],
+      "narration": "Here's the framing worth landing on. Regulators aren't racing to block AI-discovered drugs, they're racing to build a process for evaluating them, because the traditional approval framework was built around human-designed candidates and human-run trial design. The FDA-EMA joint principles are effectively the rulebook for how a claim like, my target was AI-picked and my molecule was AI-designed, gets evaluated going forward. Next episode, we look at who's actually building all of this, and who has real clinical data to show for it.",
+      "audioFile": "audio/03-clinical-trials-regulation/slide-04.wav",
+      "durationInFrames": 962
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "id": "02-protein-structure-molecule-design",
+  "title": "Protein Structure & Molecule Design",
+  "slides": [
+    {
+      "type": "title",
+      "title": "Protein Structure & Molecule Design",
+      "subtitle": "The technical core: seeing a target's shape, and designing something new to fit it",
+      "eyebrow": "Episode 02 \u2014 ai-drug-discovery-series",
+      "narration": "If episode one was the map, this is the two stages that generated almost all of the field's actual scientific breakthroughs: seeing a target's shape, and designing something new to fit it. This episode is the technical core of the series.",
+      "audioFile": "audio/02-protein-structure-molecule-design/slide-01.wav",
+      "durationInFrames": 447
+    },
+    {
+      "type": "grid",
+      "heading": "Protein structure prediction",
+      "cards": [
+        {
+          "title": "AlphaFold 3",
+          "body": "The standard baseline \u2014 predicts protein-ligand, protein-protein, and protein-nucleic acid complexes from sequence."
+        },
+        {
+          "title": "Isomorphic Labs' IsoDDE",
+          "body": "Released Feb 2026. More than doubles AF3's accuracy on realistic generalization tests, and finds novel cryptic binding pockets."
+        },
+        {
+          "title": "Known limitation",
+          "body": "Documented hallucinations in AlphaFold 3 for intrinsically disordered protein regions \u2014 this isn't solved everywhere yet."
+        }
+      ],
+      "narration": "AlphaFold 3, open-sourced in November 2024, is the standard baseline \u2014 it predicts not just single protein structures but complexes: protein to ligand, protein to protein, protein to nucleic acid. Isomorphic Labs' IsoDDE, their Drug Design Engine released in February 2026, more than doubles AF3's accuracy on protein-ligand generalization benchmarks, the harder, more realistic test of predicting binding to targets unlike anything in the training data. It can also find novel cryptic binding pockets, binding sites not visible in a protein's resting-state structure, from sequence alone. One honest caveat: there are documented hallucinations in AlphaFold 3 specifically for intrinsically disordered protein regions. Structure prediction is dramatically better than before, but it isn't solved everywhere.",
+      "audioFile": "audio/02-protein-structure-molecule-design/slide-02.wav",
+      "durationInFrames": 1573
+    },
+    {
+      "type": "text",
+      "heading": "Designing new proteins, not just predicting them",
+      "paragraphs": [
+        "ESM3, from EvolutionaryScale, is a generative model that works across sequence, structure, and function simultaneously \u2014 not just predicting structure from sequence, but generating new sequences for a desired structure or function.",
+        "It produced esmGFP, a novel fluorescent protein not found in nature \u2014 concrete proof these models can generate genuinely new, functional biology, not just predict existing biology."
+      ],
+      "narration": "ESM3, from EvolutionaryScale, is a generative model that works across sequence, structure, and function all at once, not just predicting structure from sequence, but generating new sequences for a desired structure or function. It produced esmGFP, a novel fluorescent protein not found anywhere in nature. That's concrete proof these models can generate genuinely new, functional biology, not just predict existing biology.",
+      "audioFile": "audio/02-protein-structure-molecule-design/slide-03.wav",
+      "durationInFrames": 817
+    },
+    {
+      "type": "grid",
+      "heading": "Biologics & antibody design \u2014 a parallel track",
+      "cards": [
+        {
+          "title": "Chai-2 / Chai-3",
+          "body": "Chai Discovery \u2014 partnered with Eli Lilly and licensed its antibody-design platform to Pfizer."
+        },
+        {
+          "title": "Generate Biomedicines",
+          "body": "Computational design of protein-based therapeutics."
+        },
+        {
+          "title": "Absci",
+          "body": "AI-designed antibody ABS-101 is now dosing patients in Phase 1."
+        }
+      ],
+      "narration": "Distinct from small molecules, there's a parallel track designing antibodies and other protein-based therapeutics computationally. Chai Discovery's Chai-2 and Chai-3 partnered with Eli Lilly and licensed their platform to Pfizer for next-generation antibody design. Generate Biomedicines works on computational design of protein-based therapeutics more broadly. And Absci's AI-designed antibody, A B S 101, is now dosing patients in Phase 1 \u2014 a concrete example of this track reaching human trials.",
+      "audioFile": "audio/02-protein-structure-molecule-design/slide-04.wav",
+      "durationInFrames": 990
+    },
+    {
+      "type": "text",
+      "heading": "The unglamorous, already-deployed counterpart",
+      "paragraphs": [
+        "Schr\u00f6dinger's platform \u2014 Glide for docking, QikProp, AutoQSAR, plus a new 2026 Predictive Toxicology Solution \u2014 is reportedly used by all top-20 pharma companies.",
+        "Worth naming because it's the everyday, already-at-scale software behind the headlines, not the flashiest generative-model story."
+      ],
+      "narration": "Worth naming one more thing here: Schr\u00f6dinger's platform, including Glide for docking, QikProp, AutoQSAR, and a new 2026 predictive toxicology solution, is reportedly used by all top twenty pharma companies. It's the unglamorous, already-deployed-at-scale counterpart to the flashier generative-model headlines \u2014 most of the industry's day-to-day AI use looks like this, not like a splashy new model announcement. Next episode: clinical trials, and the regulatory landscape that's forming around all of this.",
+      "audioFile": "audio/02-protein-structure-molecule-design/slide-05.wav",
+      "durationInFrames": 979
+    }
+  ]
+}
